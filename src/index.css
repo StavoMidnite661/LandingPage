@@ -1,0 +1,262 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@layer base {
+  :root {
+    /* SOVEREIGN MONOCHROME PRECISION */
+    --background: 0 0% 5%;      /* charcoal-950 */
+    --foreground: 0 0% 98%;     /* platinum-50 */
+    --card: 0 0% 10%;           /* charcoal-900 */
+    --card-foreground: 0 0% 98%; /* platinum-50 */
+    --popover: 0 0% 10%;        /* charcoal-900 */
+    --popover-foreground: 0 0% 98%; /* platinum-50 */
+    --primary: 184 100% 20%;    /* teal-600 */
+    --primary-foreground: 0 0% 98%; /* platinum-50 */
+    --secondary: 0 0% 18%;      /* charcoal-800 */
+    --secondary-foreground: 0 0% 64%; /* gray-500 */
+    --muted: 0 0% 18%;          /* charcoal-800 */
+    --muted-foreground: 0 0% 64%; /* gray-500 */
+    --accent: 184 100% 20%;     /* teal-600 */
+    --accent-foreground: 0 0% 98%; /* platinum-50 */
+    --destructive: 0 63% 30%;   /* semantic error */
+    --destructive-foreground: 0 0% 98%; /* platinum-50 */
+    --border: 0 0% 25%;         /* charcoal-700 */
+    --input: 0 0% 10%;          /* charcoal-900 */
+    --ring: 184 100% 20%;       /* teal-600 */
+    --radius: 0px;              /* Sharp corners */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border-subtle;
+  }
+  
+  body {
+    @apply bg-charcoal-950 text-platinum-50 font-body;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-synthesis-weight: none;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Surgical Precision Scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-charcoal-900;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-charcoal-700;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-teal-600;
+  }
+}
+
+@layer components {
+  /* SOVEREIGN MONOCHROME PRECISION COMPONENTS */
+  
+  /* Button System - Surgical Precision */
+  .btn-primary {
+    @apply bg-teal-600 text-platinum-50 font-semibold tracking-wider px-8 h-14 
+           border-0 transition-all duration-100 ease-out;
+  }
+  
+  .btn-primary:hover {
+    @apply bg-teal-700 transform -translate-y-1;
+  }
+  
+  .btn-primary:active {
+    @apply translate-y-1;
+  }
+  
+  .btn-secondary {
+    @apply border border-platinum-200 text-platinum-50 font-semibold tracking-wider px-8 h-14 
+           bg-transparent transition-all duration-100 ease-out;
+  }
+  
+  .btn-secondary:hover {
+    @apply border-teal-600 text-teal-600;
+  }
+  
+  .btn-compact {
+    @apply bg-teal-600 text-platinum-50 font-semibold tracking-wider px-6 h-10 
+           border-0 transition-all duration-100 ease-out;
+  }
+  
+  /* Card Components - 3-Layer Depth System */
+  .card-surface {
+    @apply bg-charcoal-900 border border-charcoal-700 p-12
+           hover:border-gray-500 transform -translate-y-2
+           transition-all duration-150 ease-out;
+  }
+  
+  .card-elevated {
+    @apply bg-charcoal-800 border border-gray-500 p-12
+           hover:border-gray-500 transform -translate-y-2
+           transition-all duration-150 ease-out;
+  }
+  
+  /* Typography - Architectural Scales */
+  .heading-hero {
+    @apply text-display-hero font-bold text-platinum-50 leading-hero tracking-extra-tight;
+  }
+  
+  .heading-display {
+    @apply text-display-1 font-bold text-platinum-50 leading-display tracking-tight;
+  }
+  
+  .heading-display-2 {
+    @apply text-display-2 font-semibold text-platinum-50 leading-snug tracking-medium;
+  }
+  
+  .heading-section {
+    @apply text-heading-1 font-semibold text-platinum-50 leading-tight tracking-slight;
+  }
+  
+  .heading-subsection {
+    @apply text-heading-2 font-medium text-platinum-50 leading-snug tracking-normal;
+  }
+  
+  .text-body-large {
+    @apply text-lg text-gray-400 leading-relaxed;
+  }
+  
+  .text-body {
+    @apply text-base text-gray-400 leading-normal;
+  }
+  
+  .text-caption {
+    @apply text-sm font-semibold text-gray-500 tracking-wider uppercase;
+  }
+  
+  .text-sovereignty {
+    @apply text-teal-600; /* ONLY for sovereignty moments */
+  }
+  
+  /* Layout - Asymmetric 60/40 System */
+  .container-sovereign {
+    @apply max-w-[1400px] mx-auto px-16;
+  }
+  
+  .section-spacing {
+    @apply py-32;
+  }
+  
+  .section-spacing-mobile {
+    @apply py-16;
+  }
+  
+  .grid-5-col {
+    @apply grid grid-cols-1 lg:grid-cols-5 gap-8;
+  }
+  
+  .grid-4-col {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8;
+  }
+  
+  .grid-3-col {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8;
+  }
+  
+  .grid-2-col {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-8;
+  }
+  
+  /* Navigation */
+  .nav-link {
+    @apply text-caption font-semibold text-gray-400 uppercase tracking-wider
+           hover:text-platinum-50 transition-colors duration-100;
+  }
+  
+  .nav-link-active {
+    @apply text-teal-600 border-b border-teal-600 pb-1;
+  }
+  
+  /* Forms */
+  .input-field {
+    @apply bg-charcoal-900 border border-charcoal-700 px-4 h-14
+           text-platinum-50 placeholder-gray-500
+           focus:border-teal-600 focus:outline-none
+           transition-colors duration-100;
+  }
+  
+  .textarea-field {
+    @apply bg-charcoal-900 border border-charcoal-700 p-4 min-h-32
+           text-platinum-50 placeholder-gray-500 resize-y
+           focus:border-teal-600 focus:outline-none
+           transition-colors duration-100;
+  }
+  
+  /* Micro-Interactions */
+  .hover-lift {
+    @apply transform transition-transform duration-150 ease-out;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-2;
+  }
+  
+  .border-accent {
+    @apply border border-teal-600;
+  }
+}
+
+/* Responsive Typography - Optimized Scaling */
+@media (max-width: 768px) {
+  .heading-hero {
+    @apply text-5xl leading-tight;  /* 48px for mobile (reduced from 64px) */
+  }
+  
+  .heading-display {
+    @apply text-4xl leading-tight;  /* 36px for mobile (reduced from 48px) */
+  }
+  
+  .heading-display-2 {
+    @apply text-3xl leading-snug;  /* 30px for mobile (reduced from 32px) */
+  }
+  
+  .heading-section {
+    @apply text-2xl leading-tight;  /* 24px - unchanged, good for mobile */
+  }
+  
+  .container-sovereign {
+    @apply px-4;
+  }
+  
+  .section-spacing {
+    @apply py-16;
+  }
+  
+  .card-surface {
+    @apply p-8;
+  }
+  
+  .card-elevated {
+    @apply p-8;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .transform {
+    transform: none !important;
+  }
+}

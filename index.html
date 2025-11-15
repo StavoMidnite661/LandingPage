@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags -->
+  <title>Gustavo Maldonado - Sovereign Finance Systems Architect | SOVR EMPIRE</title>
+  <meta name="title" content="Gustavo Maldonado - Sovereign Finance Systems Architect | SOVR EMPIRE" />
+  <meta name="description" content="Building the future of financial sovereignty. Gustavo Maldonado architects decentralized systems that empower individual freedom through trust frameworks, sovereign credit rails, and AI-driven execution." />
+  <meta name="keywords" content="Gustavo Maldonado, sovereign finance, blockchain, DeFi, cryptocurrency, smart contracts, financial sovereignty, SOVR EMPIRE, TrustVault, decentralized finance, self-sovereign identity" />
+  <meta name="author" content="Gustavo Maldonado" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ib0be14dkfn1.space.minimax.io" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ib0be14dkfn1.space.minimax.io" />
+  <meta property="og:title" content="Gustavo Maldonado - Sovereign Finance Systems Architect" />
+  <meta property="og:description" content="Building the future of financial sovereignty through decentralized systems that empower individual freedom." />
+  <meta property="og:image" content="https://ib0be14dkfn1.space.minimax.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Gustavo Maldonado - Personal Brand" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://ib0be14dkfn1.space.minimax.io" />
+  <meta property="twitter:title" content="Gustavo Maldonado - Sovereign Finance Systems Architect" />
+  <meta property="twitter:description" content="Building the future of financial sovereignty through decentralized systems that empower individual freedom." />
+  <meta property="twitter:image" content="https://ib0be14dkfn1.space.minimax.io/og-image.jpg" />
+  <meta property="twitter:image:alt" content="Gustavo Maldonado - Sovereign Finance Systems Architect" />
+  <meta property="twitter:creator" content="@trustarchitect" />
+
+  <!-- LinkedIn -->
+  <meta property="linkedin:owner" content="https://www.linkedin.com/in/trustarchitect" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style" />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" as="style" />
+
+  <!-- Google Analytics -->
+  <!-- TODO: Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 tracking ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID', {
+      page_title: 'Gustavo Maldonado - Sovereign Finance Systems Architect',
+      page_location: window.location.href,
+      content_group1: 'Personal Brand Website',
+      content_group2: 'Finance & Blockchain',
+      custom_map: {
+        'custom_parameter_1': 'page_section'
+      }
+    });
+
+    // Track scroll depth
+    function trackScrollDepth() {
+      let maxScroll = 0;
+      window.addEventListener('scroll', () => {
+        const scrollPercent = Math.round(
+          (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100
+        );
+        if (scrollPercent > maxScroll) {
+          maxScroll = scrollPercent;
+          if (maxScroll % 25 === 0 && maxScroll !== 0) {
+            gtag('event', 'scroll_depth', {
+              value: maxScroll,
+              page_location: window.location.href
+            });
+          }
+        }
+      });
+    }
+
+    // Track section views
+    function trackSectionViews() {
+      const sections = [
+        'hero', 'manifesto', 'career', 'sovr-network', 'services', 'subscription', 'contact'
+      ];
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const section = entry.target.id;
+            if (sections.includes(section)) {
+              gtag('event', 'view_section', {
+                section_name: section,
+                page_location: window.location.href
+              });
+            }
+          }
+        });
+      }, { threshold: 0.5 });
+
+      sections.forEach(section => {
+        const element = document.getElementById(section);
+        if (element) observer.observe(element);
+      });
+    }
+
+    // Initialize tracking
+    document.addEventListener('DOMContentLoaded', () => {
+      trackScrollDepth();
+      trackSectionViews();
+    });
+
+    // Track CTA clicks
+    function trackCTAClick(ctaName) {
+      gtag('event', 'cta_click', {
+        cta_name: ctaName,
+        page_location: window.location.href
+      });
+    }
+  </script>
+
+  <!-- Structured Data - Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gustavo Maldonado",
+    "alternateName": "Gustavo \"Trust Architect\" Maldonado",
+    "description": "Sovereign Finance Systems Architect and Founder of SOVR EMPIRE",
+    "url": "https://ib0be14dkfn1.space.minimax.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/trustarchitect",
+      "https://www.sovr.world"
+    ],
+    "jobTitle": "Sovereign Finance Systems Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "SOVR EMPIRE",
+      "alternateName": "SOVR Development Holdings LLC",
+      "url": "https://www.sovr.world"
+    },
+    "sameAsProperty": {
+      "@type": "PropertyValue",
+      "name": "LinkedIn Profile",
+      "value": "https://www.linkedin.com/in/trustarchitect"
+    },
+    "knowsAbout": [
+      "Blockchain Engineering",
+      "Decentralized Finance (DeFi)",
+      "Smart Contracts",
+      "Financial Sovereignty",
+      "Self-Sovereign Identity",
+      "Cryptocurrency",
+      "Tokenomics",
+      "AI Automation"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data - Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SOVR EMPIRE",
+    "alternateName": "SOVR Development Holdings LLC",
+    "description": "Engineering private trust frameworks, sovereign credit rails, and AI-driven execution",
+    "url": "https://www.sovr.world",
+    "foundingDate": "2012",
+    "founder": {
+      "@type": "Person",
+      "name": "Gustavo Maldonado"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/trustarchitect",
+      "https://ib0be14dkfn1.space.minimax.io"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "contact@sovr.world",
+      "contactType": "Customer Service"
+    }
+  }
+  </script>
+
+  <!-- Structured Data - Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Building the Future of Financial Sovereignty",
+    "description": "A manifesto on decentralized finance systems and individual empowerment",
+    "author": {
+      "@type": "Person",
+      "name": "Gustavo Maldonado"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SOVR EMPIRE",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.sovr.world/logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://ib0be14dkfn1.space.minimax.io"
+    },
+    "datePublished": "2025-11-06",
+    "dateModified": "2025-11-06",
+    "articleSection": "Technology",
+    "keywords": "financial sovereignty, blockchain, DeFi, smart contracts"
+  }
+  </script>
+
+  <!-- Performance Optimization -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
